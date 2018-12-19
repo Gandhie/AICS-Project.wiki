@@ -12,7 +12,7 @@ Amelie and Simon
 	* Estimate the similarity between two graphs using cosine?
 	* Estimate the variation of targets/landmarks of a particular relation and then rank all prepositions by this variation.
 	* What variation?
-	  - Currently stdev is calculated for the entire x, y, h, w: hence also on the height and widths of objects; but objects are the same between the relations; use `prepositions_bboxes_mask[p].mean(0)`rather than `prepositions_bboxes_mask[p].std(0).mean()`? Mehdi made a mistake here?
+	  - ~~Currently stdev is calculated for the entire x, y, h, w: hence also on the height and widths of objects; but objects are the same between the relations; use `prepositions_bboxes_mask[p].std(0).mean()`? Mehdi made a mistake here?~~
 	  - Solution using cosine: create a mask with targets (or landmarks); compare targets pairwise with cosine; take the stdev of the resulting cosine similarities
 
 >	       tar1  tar2 tar3
